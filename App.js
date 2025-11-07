@@ -1,3 +1,15 @@
-const heading = React.createElement("h1",{id:"heading"},"Hello world from react !");
+import React from "react";
+import ReactDOM from "react-dom/client";
+
+
+const Title = () => (<h1>My first component</h1>);
+
+const HeadingComponent = () => (
+    <div id="container">
+        <Title/>
+        <h1 className="head">
+    My Second component
+        </h1>
+    </div>);
 const root = ReactDOM.createRoot(document.getElementById("root"));
-root.render(heading);
+root.render(<HeadingComponent/>);
